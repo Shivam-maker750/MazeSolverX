@@ -37,3 +37,16 @@ g++ -std=c++17 "Maze SolverX.cpp" -o maze.exe -lsfml-graphics -lsfml-window -lsf
 
 ## Project Context
 Developed as a Data Structures and Algorithms academic project at JIIT, Noida.
+
+## Application Preview
+
+![MazeSolverX demonstration](maze-demo.png)
+
+## Project Report
+
+[View the detailed project report](MazeSolverX_Report.pdf)
+
+## Team Credit
+
+Developed collaboratively by a four-member student team at JIIT, Noida.
+
